@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.adobe.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "adobe-mappings-cmap",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "adobe-mappings-cmap"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20231115-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a4cc073cd4e9ae033f5cfb6b5b62da2f11759243c6a9002581c2eb1dc447442d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2da5ad60a1276df18112cd9b349f6795b3c5f4b7c51b1759f091463eb5dc8aab"
+        }
+      ],
+      "purl": "pkg:rpm/adobe-mappings-cmap@20231115-1",
+      "type": "library",
+      "version": "20231115-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a88c3beee8d2f139b47f9d7e932ec198be24991dd46fcaef2961b4b5ea855ea2"
+        }
+      ],
+      "name": "cmap-resources-20231115.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/adobe-type-tools/cmap-resources/archive/20231115.tar.gz#/cmap-resources-20231115.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cmap-resources-20231115.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.adobe.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "adobe-mappings-cmap",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "adobe-mappings-cmap"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20231115-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a4cc073cd4e9ae033f5cfb6b5b62da2f11759243c6a9002581c2eb1dc447442d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2da5ad60a1276df18112cd9b349f6795b3c5f4b7c51b1759f091463eb5dc8aab"
+        }
+      ],
+      "purl": "pkg:rpm/adobe-mappings-cmap@20231115-1",
+      "type": "library",
+      "version": "20231115-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

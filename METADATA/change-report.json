@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "adobe-mappings-cmap",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "20231115-1",
+        "old": "20231115-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "adobe-mappings-cmap",
+        "old": "adobe-mappings-cmap"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "20231115",
+        "old": "20231115"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "cmap-resources-20231115.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "a4cc073cd4e9ae033f5cfb6b5b62da2f11759243c6a9002581c2eb1dc447442d",
+      "exists_in_core": true,
+      "new_sha256": "a4cc073cd4e9ae033f5cfb6b5b62da2f11759243c6a9002581c2eb1dc447442d",
+      "old_lock_sha256": "a4cc073cd4e9ae033f5cfb6b5b62da2f11759243c6a9002581c2eb1dc447442d"
+    },
+    "spec_file": "adobe-mappings-cmap.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "adobe-mappings-cmap",
+  "run_id": "20260427T175349Z"
+}

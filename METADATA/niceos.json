@@ -1,0 +1,129 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:adobe-type-tools:cmap-resources:*:*:*:*:*:*:*:*",
+      "reason": "github adobe-type-tools/cmap-resources"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:adobe-mappings-cmap:adobe-mappings-cmap:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "make"
+    ],
+    "Obsoletes": [
+      "cmap-resources < 2019.07.30-6",
+      "cmap-resources-cns1-6 < 2019.07.30-6",
+      "cmap-resources-cns1-7 < 2019.07.30-6",
+      "cmap-resources-gb1-5 < 2019.07.30-6",
+      "cmap-resources-identity-0 < 2019.07.30-6",
+      "cmap-resources-japan1-7 < 2019.07.30-6",
+      "cmap-resources-japan2-0 < 2019.07.30-6",
+      "cmap-resources-korea1-2 < 2019.07.30-6",
+      "cmap-resources-kr-9 < 2019.07.30-6"
+    ],
+    "Provides": [
+      "cmap-resources = 20231115-6.1",
+      "cmap-resources-cns1-6 = 20231115-6.1",
+      "cmap-resources-cns1-7 = 20231115-6.1",
+      "cmap-resources-gb1-5 = 20231115-6.1",
+      "cmap-resources-identity-0 = 20231115-6.1",
+      "cmap-resources-japan1-7 = 20231115-6.1",
+      "cmap-resources-japan2-0 = 20231115-6.1",
+      "cmap-resources-korea1-2 = 20231115-6.1",
+      "cmap-resources-kr-9 = 20231115-6.1"
+    ],
+    "Requires": [
+      "adobe-mappings-cmap = 20231115-1",
+      "adobe-mappings-cmap-deprecated = 20231115-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/adobe-mappings-cmap@20231115-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2da5ad60a1276df18112cd9b349f6795b3c5f4b7c51b1759f091463eb5dc8aab",
+  "metadata_format": 2,
+  "package_dir": "adobe-mappings-cmap",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/adobe-mappings-cmap.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "cmap-resources-20231115.tar.gz",
+        "gost12": "2b46775c17b8bf450f5f9f7d056f5e1e7b27cb770a97c0709f00cb7ba49bd5cf",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "cmap-resources-20231115.tar.gz",
+        "remote_url": "https://github.com/adobe-type-tools/cmap-resources/archive/20231115.tar.gz#/cmap-resources-20231115.tar.gz",
+        "sha256": "a88c3beee8d2f139b47f9d7e932ec198be24991dd46fcaef2961b4b5ea855ea2",
+        "size": 5538754,
+        "token": "https://github.com/adobe-type-tools/cmap-resources/archive/20231115.tar.gz#/cmap-resources-20231115.tar.gz",
+        "wanted": "cmap-resources-20231115.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "20231115-1",
+    "gost12": "4e0434e623802c2a613dd4dde9e06ab0e31baee6f857d9999189252230d7cd42",
+    "license": "BSD-3-Clause",
+    "name_tag": "adobe-mappings-cmap",
+    "preprocessed_sha256": "6e89d6054ec4bebb8285aa1919f2f814328432e5f703a79ca6c9b13fbeffefe1",
+    "release": "1",
+    "sha256": "a4cc073cd4e9ae033f5cfb6b5b62da2f11759243c6a9002581c2eb1dc447442d",
+    "summary": "Adobe character mapping data set for converting between different encodings",
+    "url": "https://www.adobe.com/",
+    "version": "20231115"
+  },
+  "upstream_hints": {
+    "github": [
+      "adobe-type-tools/cmap-resources"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.adobe.com"
+    ]
+  }
+}

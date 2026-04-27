@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "cmap-resources-20231115.tar.gz",
+      "gost12": "2b46775c17b8bf450f5f9f7d056f5e1e7b27cb770a97c0709f00cb7ba49bd5cf",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "cmap-resources-20231115.tar.gz",
+      "remote_url": "https://github.com/adobe-type-tools/cmap-resources/archive/20231115.tar.gz#/cmap-resources-20231115.tar.gz",
+      "sha256": "a88c3beee8d2f139b47f9d7e932ec198be24991dd46fcaef2961b4b5ea855ea2",
+      "size": 5538754,
+      "token": "https://github.com/adobe-type-tools/cmap-resources/archive/20231115.tar.gz#/cmap-resources-20231115.tar.gz",
+      "wanted": "cmap-resources-20231115.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "adobe-mappings-cmap",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "20231115-1",
+    "name": "adobe-mappings-cmap",
+    "release": "1",
+    "version": "20231115"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "adobe-mappings-cmap.spec",
+    "gost12": "4e0434e623802c2a613dd4dde9e06ab0e31baee6f857d9999189252230d7cd42",
+    "preprocessed_sha256": "6e89d6054ec4bebb8285aa1919f2f814328432e5f703a79ca6c9b13fbeffefe1",
+    "sha256": "a4cc073cd4e9ae033f5cfb6b5b62da2f11759243c6a9002581c2eb1dc447442d"
+  }
+}
